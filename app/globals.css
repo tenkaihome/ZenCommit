@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-quicksand: var(--font-quicksand), ui-sans-serif, system-ui, sans-serif;
+  --color-sage: #8fbc8f;
+  --color-sand: #f5f5dc;
+}
+
+:root {
+  --background: #fafafa;
+  --foreground: #4a5568;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1a202c;
+    --foreground: #a0aec0;
+  }
+}
+
+body {
+  font-family: var(--font-quicksand);
+  background: var(--background);
+  color: var(--foreground);
+}
+
+@layer utilities {
+  .zen-shadow {
+    box-shadow: 0 10px 40px -10px rgba(0,0,0,0.05);
+  }
+  .zen-shadow-hover {
+    box-shadow: 0 20px 40px -10px rgba(0,0,0,0.1);
+  }
+}
